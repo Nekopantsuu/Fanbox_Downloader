@@ -4,7 +4,7 @@ FANBOX·Patreon에서 팔로우/후원 중인 작가의 게시물을 원하는 �
 
 ## 설치
 
-[Releases](https://github.com/TTOGEARII/Fanbox_Downloader/releases/latest)에서 **FanboxUpdater-win-Setup.exe**를 받아 실행하면 설치됩니다.
+[Releases](https://github.com/Nekopantsuu/Fanbox_Downloader/releases/latest)에서 **FanboxUpdater-win-Setup.exe**를 받아 실행하면 설치됩니다.
 
 - 새 버전이 나오면 **앱이 자동으로 감지**해서(시작 시 + 6시간마다) 상단에 "⬆ 업데이트" 버튼이 나타납니다. 클릭 한 번으로 업데이트 후 재시작됩니다.
 - 설정과 받은 기록은 `%AppData%\FanboxUpdater`에 저장되어 업데이트해도 유지됩니다.

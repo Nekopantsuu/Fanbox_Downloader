@@ -9,7 +9,7 @@ namespace Updater.App;
 /// <summary>GitHub Releases에서 새 버전을 확인하고 적용한다 (Velopack).</summary>
 public class UpdateService
 {
-    public const string RepoUrl = "https://github.com/TTOGEARII/Fanbox_Downloader";
+    public const string RepoUrl = "https://github.com/Nekopantsuu/Fanbox_Downloader";
 
     private readonly UpdateManager _manager = new(new GithubSource(RepoUrl, null, false));
 
